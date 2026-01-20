@@ -15,9 +15,9 @@
 }
 
 .secondary{
- width: 147px;
- height: 44px;
-padding:6px 25px;
+ 
+
+
   border-radius:50px;
   color:rgba(0, 255, 136, 1);
   font-size: 1rem;
@@ -26,6 +26,7 @@ padding:6px 25px;
 cursor: pointer;
 background: transparent;
 }
+    
 .flex{
     display: flex;
 }
@@ -265,6 +266,7 @@ background-color:  #1A0B2E;
   height: 100%;
   border: 0;
 }
+
 .time-row {
   position: relative;
   bottom: 3px;
@@ -338,6 +340,19 @@ padding: 5px;
 border: 1px solid rgba(83, 60, 114, 1);
 border-radius: 100%;
 }
+.cta {
+  display: inline-flex;
+  align-items: center;     
+  gap: 0.5rem;             
+  padding: 0.75rem 1.25rem;
+  font-size: 1rem;
+  line-height: 1;  
+}   
+.cta img {
+  width: 1em;
+  height: 1em;          
+  flex-shrink: 0;
+}  
 
 .footer {
   background: url("./assets/footer-bg.png") center/cover no-repeat;
