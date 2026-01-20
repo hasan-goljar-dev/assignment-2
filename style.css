@@ -410,8 +410,8 @@ footer h1 {
   }
 
   .img-parents {
-    justify-content: center;
-    padding-top: 80px;
+    /* justify-content: center; */
+    /* padding-top: 80px; */
   }
 
   .img-parents img {
@@ -420,15 +420,14 @@ footer h1 {
     display: block;
   }
 
-  .maicrophone-parents {
-    justify-content: center;
-
+ 
+    
 
   }
 
   .bg-maicrophone img {
    position: relative;
-   bottom: 250px;
+   bottom: px;
    
   }
 
