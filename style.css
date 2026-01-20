@@ -385,13 +385,7 @@ footer h1 {
   color: #fff;
 }
 
-
-
-
-
-
-@media (max-width: 576px) {
-
+ @media (max-width: 576px) {
 
   .container,
   .container-feature,
@@ -409,22 +403,12 @@ footer h1 {
     padding: 0 16px;
   }
 
-  .img-parents {
-    /* justify-content: center; */
-    /* padding-top: 80px; */
-  }
 
   .img-parents img {
     width: 300px;
     margin: 0 auto;
     display: block;
   }
-
- 
-    
-
-  }
-
   .bg-maicrophone img {
    position: relative;
    bottom: px;
@@ -501,4 +485,5 @@ footer h1 {
   .platforms img {
     height: 22px;
   }
-}
+
+ }
